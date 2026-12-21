@@ -8,7 +8,6 @@ Built with **Google AI Studio**, this application allows users to upload a heads
 
 ## **Cinematic Photos** uses generative AI to create professional-looking cinematic images from user-provided photos.
 
-**URL : https://copy-photocreation.ai.studio**
 
 The application combines:
 - 👤 User-uploaded headshot or full-body photos
